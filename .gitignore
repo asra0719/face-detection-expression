@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project specific
+data/known_faces/*
+!data/known_faces/.gitkeep
+data/person_details.xlsx
+*.log
+
+# Ignore anything downloaded during deepface/model runs
+weights/
+.deepface/
+
+# Excel lock files
+~$*.xlsx
